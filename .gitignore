@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Flask instance folder
+instance/
+*.sqlite
+*.db
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Python env variables
+*.env
+
+# Node / Frontend dependencies if any
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Pytest cache
+.pytest_cache/

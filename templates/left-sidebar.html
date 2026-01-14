@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+<!--
+	Strongly Typed by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Left Sidebar - Strongly Typed by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../static/css/main.css" />
+	</head>
+	<body class="left-sidebar is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<section id="header">
+					<div class="container">
+
+						<!-- Logo -->
+							<h1 id="logo"><a href="index.html">Have a Café Suggestion?</a></h1>
+							<p>Know a great café we should feature? Share it with us!</p>
+
+						<!-- Nav -->
+							<nav id="nav">
+								<ul>
+									<li><a class="icon solid fa-home" href="{{ url_for('home') }}"><span>Home</span></a></li>
+								</ul>
+							</nav>
+
+					</div>
+				</section>
+
+			<!-- Thank you note -->
+			<section id="footer">
+    <div class="container">
+        <header>
+            <h2>Have a Café Suggestion? <strong>Let us know!</strong></h2>
+        </header>
+
+        {% if success_message %}
+        <div class="box success-message" style="background:#d4edda; color:#155724; padding:10px; margin-bottom:15px; border-radius:5px;">
+            {{ success_message }}
+        </div>
+        {% endif %}
+
+        <div class="row">
+            <div class="col-12">
+                <section>
+                    <form method="post" action="{{ url_for('add_cafe') }}">
+                        <div class="row gtr-50">
+                            <!-- Campos do formulário -->
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </div>
+</section>
+			<!-- Add a Cafe -->
+<section id="footer">
+    <div class="container">
+        <header>
+            <h2>Have a Café Suggestion? <strong>Let us know!</strong></h2>
+        </header>
+        <div class="row">
+            <div class="col-12">
+                <section>
+                    <form method="post" action="{{ url_for('add_cafe') }}">
+                        <div class="row gtr-50">
+
+                            <!-- Basic info -->
+                            <div class="col-6 col-12-small">
+                                <input name="name" placeholder="Cafe Name" type="text" required />
+                            </div>
+                            <div class="col-6 col-12-small">
+                                <input name="location" placeholder="City / Location" type="text" required />
+                            </div>
+
+                            <!-- URLs -->
+                            <div class="col-6 col-12-small">
+                                <input name="map_url" placeholder="Google Maps URL" type="text" required />
+                            </div>
+                            <div class="col-6 col-12-small">
+                                <input name="img_url" placeholder="Image URL" type="text" required />
+                            </div>
+
+                            <!-- Seats and Price -->
+                            <div class="col-6 col-12-small">
+                                <input name="seats" placeholder="Number of Seats" type="text" required />
+                            </div>
+                            <div class="col-6 col-12-small">
+                                <input name="coffee_price" placeholder="Coffee Price (optional)" type="text" />
+                            </div>
+
+							<!-- Booleans as dropdowns -->
+							<div class="col-6 col-12-small">
+								<label for="has_toilet">Has Toilet</label>
+								<select name="has_toilet" id="has_toilet" required>
+									<option value="True">Yes</option>
+									<option value="False">No</option>
+								</select>
+							</div>
+							<div class="col-6 col-12-small">
+								<label for="has_wifi">Has WiFi</label>
+								<select name="has_wifi" id="has_wifi" required>
+									<option value="True">Yes</option>
+									<option value="False">No</option>
+								</select>
+							</div>
+							<div class="col-6 col-12-small">
+								<label for="has_sockets">Has Sockets</label>
+								<select name="has_sockets" id="has_sockets" required>
+									<option value="True">Yes</option>
+									<option value="False">No</option>
+								</select>
+							</div>
+							<div class="col-6 col-12-small">
+								<label for="can_take_calls">Can Take Calls</label>
+								<select name="can_take_calls" id="can_take_calls" required>
+									<option value="True">Yes</option>
+									<option value="False">No</option>
+								</select>
+							</div>
+
+                            <!-- Submit button -->
+                            <div class="col-12">
+                                <button type="submit" class="button icon solid fa-mug-hot">Submit Café</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </div>
+</section>
+		<!-- Scripts -->
+			<script src="../static/js/jquery.min.js"></script>
+			<script src="../static/js/jquery.dropotron.min.js"></script>
+			<script src="../static/js/browser.min.js"></script>
+			<script src="../static/js/breakpoints.min.js"></script>
+			<script src="../static/js/util.js"></script>
+			<script src="../static/js/main.js"></script>
+
+	</body>
+</html>
